@@ -23,14 +23,14 @@ import com.tka.sams.api.service.UserService;
 
 @RestController
 @RequestMapping("/user")
-@CrossOrigin("http://localhost:4200")
+@CrossOrigin("http://localhost:5173")
 public class UserController {
 
 	@Autowired
 	private UserService service;
 	
 	
-// http://localhost:8091/user/login-user
+// http://localhost:8080/user/login-user
 	@PostMapping("/login-user")
 	public Object loginUser(@RequestBody LoginRequest request) {
 		User user = service.loginUser(request);
